@@ -11,7 +11,7 @@ Infocus Software Solutions is a Hyderabad-based commerce engineering company tha
 [![Clutch](https://img.shields.io/badge/Clutch-Reviews-17313B?style=for-the-badge)](https://clutch.co/profile/infocus-software-solutions)
 [![Email](https://img.shields.io/badge/Email-info@infocus--solution.com-1C7F8C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@infocus-solution.com)
 
-Hyderabad, India · Shopify partner
+Hyderabad, India · Magento / Adobe Commerce Experts . Shopify Experts
 
 </div>
 
