@@ -2,65 +2,100 @@
 
 # Infocus Software Solutions
 
-### We build high-performing commerce on Magento & Shopify — and make it ready for AI shopping agents.
+### Commerce for the AI era, built by Magento and Shopify engineers.
 
-[![Website](https://img.shields.io/badge/Website-infocus--solution.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://infocus-solution.com/)
+Infocus Software Solutions is a Hyderabad-based commerce engineering company that builds Magento and Shopify stores and AI tools for commerce, including agentic-commerce connectors, AI search and Sampark Sutra.
+
+[![Website](https://img.shields.io/badge/Website-infocus--solution.com-2F3FB5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/in-focus-software-solution)
-[![Email](https://img.shields.io/badge/Email-info@infocus--solution.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@infocus-solution.com)
+[![Clutch](https://img.shields.io/badge/Clutch-Reviews-17313B?style=for-the-badge)](https://clutch.co/profile/infocus-software-solutions)
+[![Email](https://img.shields.io/badge/Email-info@infocus--solution.com-1C7F8C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@infocus-solution.com)
 
-📍 Hyderabad, India · Working with brands worldwide (India, Gulf, US & more)
+Hyderabad, India · Shopify partner
 
 </div>
 
 ---
 
-## 👋 Who we are
+## Who we are
 
-Infocus is an e-commerce engineering studio. Our team brings **18 years of hands-on Magento experience** and has spent the last 3 years building on **Shopify**. We design, build, extend and support online stores for B2B and B2C brands — and we build the mobile apps and AI tools around them.
-
-> **AI-ready commerce:** We've built working **UCP / ACP / MCP connectors** that let AI agents in Claude, ChatGPT and Gemini search catalogs and place orders on a store.
+We are a Magento and Shopify engineering team in Hyderabad. We design, build, extend and support online stores for B2B and B2C brands, and we build the mobile apps and AI tools around them.
 
 ---
 
-## 🛠️ What we do
+## Agentic commerce: Search to Cart
 
-| | Service | What you get |
-|---|---|---|
-| 🟧 | **Magento / Adobe Commerce** | Store builds, custom extensions, Hyvä theme & checkout, upgrades, performance tuning, ongoing support |
-| 🟩 | **Shopify** | Custom themes, Shopify apps, accelerator kits, store setup & migration |
-| 🤖 | **Agentic & AI commerce** | UCP/ACP/MCP connectors, AI intent-based search, AI shopping assistants, AI-search readiness |
-| 📱 | **Mobile commerce apps** | Android & iOS apps in Flutter and React Native / Expo, connected to your store |
-| 🔌 | **Integrations** | ERP, CRM, payments (Stripe, Razorpay, Adobe Payment Services), shipping and third-party APIs |
-| 🧰 | **Support as a Service** | A dedicated team for fixes, updates and monitoring of live stores |
+### Your products, found and carted inside AI assistants. Shoppers finish on your store.
+
+People are starting to shop through AI assistants. **Search to Cart** is our connector that lets assistants find your products and add them to a cart, while checkout and payment stay on your store.
+
+- **Open protocols:** connectors built on UCP, ACP and MCP, the open protocols assistants use to work with stores
+- **Clean product data:** product and structured data cleaned up, so assistants read your catalog correctly
+- **Your checkout:** checkout always completes on your own store
+
+**How it works**
+
+1. **Connect your store.** A secure connector links the AI assistant to your store.
+2. **Shoppers ask in plain words.** For example: *"Find me an elegant black dress for dinner under $80 and add it to my cart."* The assistant searches your live catalog and shows real products with price and stock.
+3. **A real cart on your store.** The chosen product goes into a real cart on your store, and the shopper finishes checkout there.
+
+**Where it runs:** our connector works in ChatGPT, Claude and Gemini. Magento and Adobe Commerce: live today. Shopify: in progress.
+
+**See it and try it**
+
+- [Watch the Search to Cart demo](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#agentic-commerce): a shopper asks ChatGPT for a product and it lands in a real cart on the store.
+- [Run the free AI-readiness check](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#readiness-check): enter your store URL, we check the public signals AI assistants rely on, and email you a scored report within 48 hours. Public pages only: we never ask for admin access, passwords or API keys.
 
 ---
 
-## 🚀 Our products
+## What we do
 
-### 📞 [SamparkSutra](https://infocus-solution.com/)
-AI workflows that **call, understand and act**. Automates delivery confirmation, COD order verification and failed-delivery recovery — in Indian languages. Integrated with Magento / Adobe Commerce.
-
-### 👗 Fashion AI Agent
-An AI stylist and shopping assistant that understands what the shopper means, not just the keywords they type.
-
-### 🔍 AI Intent-Based Search
-Search that understands natural-language queries like *"black dress for a summer wedding under ₹3,000"*.
-
----
-
-## 💼 Selected work
-
-| Project | What we built |
+| Service | What you get |
 |---|---|
-| **Samyathi** | Fashion marketplace and companion mobile app |
-| **PallaviPuri** | Shopify store build |
-| **Helya** | Food product scanning app (Flutter + Django) — live on Android & iOS |
-
-**Industries we serve:** fashion · healthcare · electronics · manufacturing · retail · specialty commerce
+| **Agentic commerce** | UCP, ACP and MCP connectors, AI-search readiness, and a [free AI-readiness check](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#readiness-check) for your store |
+| **AI search and agents** | Intent search where shoppers describe what they want and find it, plus shopping-agent work |
+| **Magento and Adobe Commerce** | Store builds, custom extensions, Hyvä theme and checkout, upgrades, performance tuning and ongoing support |
+| **Shopify** | Custom themes, Shopify apps, accelerators, store setup and migration |
+| **Mobile commerce apps** | Android and iOS apps in Flutter and React Native, connected to your store |
+| **Integrations** | ERP, CRM, payments (Stripe, Razorpay, Adobe Payment Services), shipping and third-party APIs |
+| **Support as a service** | A dedicated team for fixes, updates and monitoring of live stores |
 
 ---
 
-## 🧱 Tech stack
+## Our products
+
+### [Sampark Sutra](https://samparksutra.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme) (MVP)
+AI that calls customers, understands them and acts in your systems: cash-on-delivery confirmation and failed-delivery recovery for Indian online sellers. Verified with a Magento store.
+
+### [Search to Cart](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#agentic-commerce) (live on Magento, Shopify in progress)
+Agentic-commerce connector: shoppers ask ChatGPT, Claude or Gemini for a product in plain words, and it lands in a real cart on your store. Checkout stays on your store. [More above](#agentic-commerce-search-to-cart).
+
+### [AI intent search](https://store-demo.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme) (live demo)
+Search that understands what the shopper means, not just the keywords they type. Try it on the demo store.
+
+### Fashion AI agent (in development)
+An AI stylist and shopping assistant for fashion stores.
+
+---
+
+## Projects
+
+Every project carries an honest status label. As of December 2026:
+
+| Project | Status | What we built |
+|---|---|---|
+| **Pallavi Puri** | In UAT | Shopify website built end to end, launch planned by 20 December 2026 |
+| **Samyathi** | In UAT | Fashion marketplace on Magento Open Source with a React Native mobile app, launch planned for February 2027 |
+| **Helya** | Live | Subscription app for the food industry: Flutter app with a Python and Django backend, [live on Google Play](https://play.google.com/store/apps/details?id=ai.helya) |
+| **Scorpion** | Live | Magento Open Source store for a Mexican grocery chain, supported by us for three years, since our first year |
+| **Lazy Rebel** | Live | Shopify store |
+| **Best Appliance Deals** | In UAT | B2C Shopify store for home appliances |
+| **Insoleus** | Delivered | IoT mobile app for Android and iOS |
+| **Point Care** | Delivered | Mobile app |
+
+---
+
+## Tech stack
 
 **Commerce**
 ![Magento](https://img.shields.io/badge/Magento-EE672F?style=flat-square&logo=magento&logoColor=white)
@@ -77,7 +112,7 @@ Search that understands natural-language queries like *"black dress for a summer
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Mobile & Frontend**
+**Mobile and frontend**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
@@ -92,14 +127,14 @@ Search that understands natural-language queries like *"black dress for a summer
 
 ---
 
-## 🤝 Work with us
+## Work with us
 
-Planning a new store, a Magento → Hyvä upgrade, a mobile app, or want your catalog to show up in AI shopping agents?
+Planning a new store, a Magento to Hyvä upgrade or a mobile app, or want your store to be discoverable in AI assistants? Start with the [free AI-readiness check](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#readiness-check) or get in touch.
 
-**📧 [info@infocus-solution.com](mailto:info@infocus-solution.com)** · **📞 +91 97017 58586** · **🌐 [infocus-solution.com](https://infocus-solution.com/)**
+**Email:** [info@infocus-solution.com](mailto:info@infocus-solution.com) · **Phone:** +91 97017 58586 · **Web:** [infocus-solution.com](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme)
 
 <div align="center">
 
-<sub>Infocus Software Solutions (AV Focus Software Solutions Pvt. Ltd.) · Gachibowli, Hyderabad, India</sub>
+<sub>Infocus Software Solutions · 5th Floor, Sai Sruha Bliss, Khajaguda, Gachibowli, Hyderabad 500032, India</sub>
 
 </div>
