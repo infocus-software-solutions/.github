@@ -43,7 +43,7 @@ People are starting to shop through AI assistants. **Search to Cart** is our con
 
 **See it and try it**
 
-- [Watch the Search to Cart demo](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#agentic-commerce): a shopper asks ChatGPT for a product and it lands in a real cart on the store.
+- [Watch the Search to Cart demo](https://store-demo.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#agentic-commerce): a shopper asks ChatGPT for a product and it lands in a real cart on the store.
 - [Run the free AI-readiness check](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#readiness-check): enter your store URL, we check the public signals AI assistants rely on, and email you a scored report within 48 hours. Public pages only: we never ask for admin access, passwords or API keys.
 
 ---
@@ -64,7 +64,7 @@ People are starting to shop through AI assistants. **Search to Cart** is our con
 
 ## Our products
 
-### [Search to Cart](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#agentic-commerce) (live on Magento, Shopify in progress)
+### [Search to Cart](https://store-demo.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#agentic-commerce) (live on Magento, Shopify in progress)
 Agentic-commerce connector: shoppers ask ChatGPT, Claude or Gemini for a product in plain words, and it lands in a real cart on your store. Checkout stays on your store. [More above](#agentic-commerce-search-to-cart).
 
 ### [AI intent search](https://store-demo.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme) (Magento live demo for English and Spanish Store)
