@@ -64,14 +64,14 @@ People are starting to shop through AI assistants. **Search to Cart** is our con
 
 ## Our products
 
-### [Sampark Sutra](https://samparksutra.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme) (MVP)
-AI that calls customers, understands them and acts in your systems: cash-on-delivery confirmation and failed-delivery recovery for Indian online sellers. Verified with a Magento store.
-
 ### [Search to Cart](https://infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme#agentic-commerce) (live on Magento, Shopify in progress)
 Agentic-commerce connector: shoppers ask ChatGPT, Claude or Gemini for a product in plain words, and it lands in a real cart on your store. Checkout stays on your store. [More above](#agentic-commerce-search-to-cart).
 
-### [AI intent search](https://store-demo.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme) (live demo)
+### [AI intent search](https://store-demo.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme) (Magento live demo for English and Spanish Store)
 Search that understands what the shopper means, not just the keywords they type. Try it on the demo store.
+
+### [Sampark Sutra](https://samparksutra.infocus-solution.com/?utm_source=github&utm_medium=referral&utm_content=org-readme) (MVP)
+AI that calls customers, understands them and acts in your systems: cash-on-delivery confirmation and failed-delivery recovery for Indian online sellers. Verified with a Magento store.
 
 ### Fashion AI agent (in development)
 An AI stylist and shopping assistant for fashion stores.
